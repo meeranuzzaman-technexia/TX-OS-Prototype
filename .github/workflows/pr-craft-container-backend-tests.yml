@@ -289,7 +289,7 @@ jobs:
         working-directory: backend
         run: alembic upgrade head
 
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # ratchet:actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # ratchet:actions/setup-go@v5
         with:
           go-version-file: microvm/go.mod
           cache: false

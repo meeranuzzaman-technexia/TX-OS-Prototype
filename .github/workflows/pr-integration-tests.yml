@@ -623,7 +623,7 @@ jobs:
 
       - name: Build CLI binary (for CLI integration tests)
         if: matrix.test-dir.path == 'tests/integration/tests/cli'
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # zizmor: ignore[cache-poisoning]
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # zizmor: ignore[cache-poisoning]
         with:
           go-version: "1.27.4"
           cache-dependency-path: "cli/go.sum"
